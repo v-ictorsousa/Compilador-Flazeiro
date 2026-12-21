@@ -28,6 +28,6 @@ O projeto reúne as etapas de análise e verificação estática do front-end:
 2. Execute `VerificadorTest` para rodar os 104 casos de teste.
 3. Para testar um arquivo específico via `Main`, informe o caminho do programa (por exemplo, `test/programas/dec01_int_double.txt`).
 
-## Autor
+## Autores
 
 Victor de Sousa Moura e Luiz Henrique — Ciência da Computação (UFU) — GitHub: `v-ictorsousa`
