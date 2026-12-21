@@ -1,0 +1,12 @@
+int g(int a) {
+    return "x";
+}
+int f(int a) {
+    return;
+}
+void p() {
+    return 2;
+}
+double h(int a) {
+    return a;
+}

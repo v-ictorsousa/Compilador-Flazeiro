@@ -1,0 +1,5 @@
+linha 5: tipos incompatíveis em '+': string e int
+linha 6: tipos incompatíveis na atribuição a 'ok': bool recebe int
+linha 7: operando incompatível em '-': string
+linha 8: operando incompatível em '!': int
+4 erro(s), 0 aviso(s)

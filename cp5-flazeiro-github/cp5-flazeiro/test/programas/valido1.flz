@@ -1,0 +1,14 @@
+// válido 1: funções, tipos básicos, retorno com e sem valor
+int soma(int a, int b) {
+    return a + b;
+}
+void saudar(string nome) {
+    string msg = "ola";
+    return;
+}
+double media(double x, double y) {
+    return (x + y) / 2;
+}
+bool ehLetra(char c) {
+    return c == 'a' || c == 'b';
+}

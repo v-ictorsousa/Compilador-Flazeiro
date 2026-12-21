@@ -1,0 +1,7 @@
+double metade(double x) {
+    return x / 2;
+}
+void main() {
+    double a = metade(3);
+    double b = metade("3");
+}

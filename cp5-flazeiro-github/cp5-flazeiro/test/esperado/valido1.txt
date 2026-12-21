@@ -1,0 +1,36 @@
+Programa
+  DeclFunc(int soma)
+    Param(int a)
+    Param(int b)
+    Bloco
+      Retorno
+        Bin(+)
+          Id(a)
+          Id(b)
+  DeclFunc(void saudar)
+    Param(string nome)
+    Bloco
+      DeclVar(string msg)
+        Literal(string "ola")
+      Retorno
+  DeclFunc(double media)
+    Param(double x)
+    Param(double y)
+    Bloco
+      Retorno
+        Bin(/)
+          Bin(+)
+            Id(x)
+            Id(y)
+          Literal(int 2)
+  DeclFunc(bool ehLetra)
+    Param(char c)
+    Bloco
+      Retorno
+        Bin(||)
+          Bin(==)
+            Id(c)
+            Literal(char 'a')
+          Bin(==)
+            Id(c)
+            Literal(char 'b')

@@ -1,0 +1,6 @@
+void registra(int v) {
+}
+void main() {
+    int a = registra(2);
+    int b = registra(1) + 1;
+}

@@ -1,0 +1,2 @@
+linha 6: argumento 1 de 'metade': esperado double, veio string
+1 erro(s), 0 aviso(s)

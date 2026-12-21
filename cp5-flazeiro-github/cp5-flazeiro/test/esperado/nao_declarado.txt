@@ -1,0 +1,9 @@
+usos:
+linha 3: x -> x@1
+linha 4: x -> x@1
+linha 5: z -> z@4
+erros:
+linha 3: 'y' não declarado
+linha 4: 'w' não declarado
+linha 5: 'g' não declarado
+linha 9: 'k' não declarado

@@ -1,0 +1,7 @@
+int area(int lado) {
+    return lado * lado;
+}
+double area(double lado) {
+    return lado * lado;
+}
+double x = area(2.5);

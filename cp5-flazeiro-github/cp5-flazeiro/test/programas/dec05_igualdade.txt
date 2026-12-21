@@ -1,0 +1,9 @@
+void f() {
+    int n = 1;
+    double d = 1.0;
+    bool ok = True;
+    bool a = n == d;
+    bool b = ok == True;
+    bool c = ok == 1;
+    bool e = 'a' != "a";
+}

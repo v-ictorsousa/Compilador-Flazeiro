@@ -1,0 +1,11 @@
+int fatorial(int n) {
+    int r = 1;
+    while (n > 1) {
+        r = r * n;
+        n = n - 1;
+    }
+    if (r < 0) {
+        return 0;
+    }
+    return r;
+}

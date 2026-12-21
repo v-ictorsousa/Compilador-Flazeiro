@@ -1,0 +1,12 @@
+bool ehPar(int n) {
+    if (n == 0) {
+        return True;
+    }
+    return ehImpar(n - 1);
+}
+bool ehImpar(int n) {
+    if (n == 0) {
+        return False;
+    }
+    return ehPar(n - 1);
+}

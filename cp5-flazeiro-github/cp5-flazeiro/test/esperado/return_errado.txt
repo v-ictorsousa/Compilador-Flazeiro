@@ -1,0 +1,4 @@
+linha 2: 'g' devolve int, mas 'return' dá string
+linha 5: 'return' sem valor em 'f', que devolve int
+linha 8: procedimento 'p' não devolve valor
+3 erro(s), 0 aviso(s)

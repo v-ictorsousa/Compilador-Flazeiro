@@ -1,0 +1,3 @@
+linha 5: 'dobro' é função e só pode ser usada com parênteses
+linha 6: 'dobro' é função e não pode receber valor
+2 erro(s), 0 aviso(s)

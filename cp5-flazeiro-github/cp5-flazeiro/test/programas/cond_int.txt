@@ -1,0 +1,9 @@
+void f() {
+    int n = 3;
+    if (n) {
+        n = 0;
+    }
+    while ("sim") {
+        n = n - 1;
+    }
+}

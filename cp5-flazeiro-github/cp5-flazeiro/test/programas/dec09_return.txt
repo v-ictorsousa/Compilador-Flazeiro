@@ -1,0 +1,8 @@
+int a(bool c) {
+    if (c) {
+        return 1;
+    }
+}
+int b(int n) {
+    n = n + 1;
+}

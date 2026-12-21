@@ -1,0 +1,35 @@
+Programa
+  DeclFunc(void contar)
+    Param(int n)
+    Bloco
+      DeclVar(int i)
+        Literal(int 0)
+      While
+        Bin(<)
+          Id(i)
+          Id(n)
+        Bloco
+          If
+            Bin(==)
+              Id(i)
+              Literal(int 5)
+            Bloco
+              Atrib(i)
+                Bin(+)
+                  Id(i)
+                  Literal(int 2)
+            If
+              Bin(&&)
+                Bin(>=)
+                  Id(i)
+                  Literal(int 8)
+                Bin(!=)
+                  Id(n)
+                  Literal(int 0)
+              Bloco
+                Retorno
+              Bloco
+                Atrib(i)
+                  Bin(+)
+                    Id(i)
+                    Literal(int 1)

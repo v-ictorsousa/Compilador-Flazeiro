@@ -1,0 +1,10 @@
+int x = 1;
+void f() {
+    y = x;
+    int z = w + x;
+    g(z);
+    {
+        int k = 2;
+    }
+    k = 3;
+}

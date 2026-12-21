@@ -1,0 +1,6 @@
+linha 7: 'w' não declarado
+linha 7: tipos incompatíveis em '-': string e int
+linha 8: argumento 1 de 'dobro': esperado int, veio bool
+linha 9: condição de 'if' deve ser bool, mas é int
+linha 10: tipos incompatíveis na atribuição a 'ok': bool recebe string
+5 erro(s), 0 aviso(s)

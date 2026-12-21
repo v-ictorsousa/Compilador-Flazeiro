@@ -1,0 +1,13 @@
+// válido 2: while, if / else if / else, comparações
+void contar(int n) {
+    int i = 0;
+    while (i < n) {
+        if (i == 5) {
+            i = i + 2;
+        } else if (i >= 8 && n != 0) {
+            return;
+        } else {
+            i = i + 1;
+        }
+    }
+}

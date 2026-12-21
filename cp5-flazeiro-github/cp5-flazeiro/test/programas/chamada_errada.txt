@@ -1,0 +1,14 @@
+int soma(int a, int b) {
+    return a + b;
+}
+void mostra(string s) {
+}
+void main() {
+    double d = 2.5;
+    int r1 = soma(1);
+    int r2 = soma(1, 2, 3);
+    int r3 = soma(1, d);
+    mostra(10);
+    int n = 3;
+    int r4 = n(3);
+}

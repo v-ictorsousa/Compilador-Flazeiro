@@ -1,0 +1,13 @@
+// válido 3: globais, chamadas, unários, precedência, bloco aninhado
+int limite = 10;
+bool ativo;
+double pi = 3.14;
+bool testa(int a, int b) {
+    return !(a >= b) && (a != 0 || b < limite);
+}
+void main() {
+    int r = soma(1, 2 * 3);
+    ativo = True;
+    imprime(-r, "fim");
+    { int local = 1; }
+}

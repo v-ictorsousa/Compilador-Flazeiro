@@ -1,0 +1,19 @@
+void f(bool c) {
+    int x;
+    int y;
+    int z;
+    int w;
+    x = x + 1;
+    if (c) {
+        y = 1;
+    }
+    if (c) {
+        z = 1;
+    } else {
+        z = 2;
+    }
+    while (c) {
+        w = 1;
+    }
+    int r = y + z + w;
+}

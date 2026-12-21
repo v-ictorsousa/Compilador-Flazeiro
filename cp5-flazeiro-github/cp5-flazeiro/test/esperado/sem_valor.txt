@@ -1,0 +1,4 @@
+linha 6: aviso: 'x' pode estar sem valor
+linha 18: aviso: 'y' pode estar sem valor
+linha 18: aviso: 'w' pode estar sem valor
+0 erro(s), 3 aviso(s)

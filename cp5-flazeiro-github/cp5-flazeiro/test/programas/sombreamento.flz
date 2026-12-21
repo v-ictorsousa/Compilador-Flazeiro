@@ -1,0 +1,16 @@
+int x = 1;
+int soma(int a, int b) {
+    return a + b;
+}
+void calcula(int n) {
+    int y = x;
+    {
+        int x = n;
+        {
+            int y = x + 1;
+            x = soma(y, n);
+        }
+        y = x;
+    }
+    x = y;
+}

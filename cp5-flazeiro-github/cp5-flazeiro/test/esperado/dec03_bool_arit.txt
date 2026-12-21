@@ -1,0 +1,3 @@
+linha 3: tipos incompatíveis em '+': bool e int
+linha 4: condição de 'while' deve ser bool, mas é int
+2 erro(s), 0 aviso(s)

@@ -1,0 +1,9 @@
+void f() {
+    int n = 3;
+    string s = "oi";
+    bool ok = True;
+    n = s + 1;
+    ok = n + 1;
+    n = -s;
+    ok = !n;
+}

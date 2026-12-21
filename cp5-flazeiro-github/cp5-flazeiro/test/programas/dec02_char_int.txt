@@ -1,0 +1,6 @@
+void f() {
+    char c = 'a';
+    bool b = c < 'z';
+    int n = c + 1;
+    bool e = c == 1;
+}

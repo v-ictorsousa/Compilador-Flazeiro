@@ -1,0 +1,12 @@
+int dobro(int n) {
+    return n * 2;
+}
+void main() {
+    int n = 3;
+    string s = "oi";
+    n = (s - 1) * 2 + w;
+    bool ok = dobro(True) > 0;
+    if (n + 1) {
+        ok = s;
+    }
+}

@@ -1,0 +1,3 @@
+linha 5: tipos incompatíveis em '<': string e string
+linha 6: tipos incompatíveis em '+': string e int
+2 erro(s), 0 aviso(s)

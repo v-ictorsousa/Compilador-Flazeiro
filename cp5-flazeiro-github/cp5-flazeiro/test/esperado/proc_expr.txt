@@ -1,0 +1,3 @@
+linha 4: 'registra' é procedimento e não devolve valor
+linha 5: 'registra' é procedimento e não devolve valor
+2 erro(s), 0 aviso(s)

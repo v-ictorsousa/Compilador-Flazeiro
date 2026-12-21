@@ -1,0 +1,7 @@
+void f() {
+    int n = 3;
+    double d = n;
+    d = n + 0.5;
+    n = d;
+    int m = 2.5;
+}

@@ -1,0 +1,3 @@
+linha 4: 'area' já declarado neste escopo (linha 1)
+linha 7: argumento 1 de 'area': esperado int, veio double
+2 erro(s), 0 aviso(s)

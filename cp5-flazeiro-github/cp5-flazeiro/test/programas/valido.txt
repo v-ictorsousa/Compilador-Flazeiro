@@ -1,0 +1,32 @@
+int total = 0;
+double taxa = 1.5;
+bool ativo = True;
+char letra = 'a';
+string nome = "flazeiro";
+int soma(int a, int b) {
+    return a + b;
+}
+double media(int a, double b) {
+    return (a + b) / 2;
+}
+void registra(string msg) {
+    nome = msg;
+    return;
+}
+void main() {
+    int i = 0;
+    double m = media(3, 4);
+    while (i < 10 && ativo) {
+        i = soma(i, 1);
+        if (letra == 'a' || nome == "x") {
+            total = total + i;
+        } else if (!ativo) {
+            m = m * taxa;
+        } else {
+            m = -m;
+        }
+    }
+    taxa = i;
+    registra("fim");
+    soma(1, 2);
+}

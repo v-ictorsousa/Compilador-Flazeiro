@@ -1,0 +1,9 @@
+int contador = 0;
+double fator = 2.0;
+void incrementa(int passo) {
+    contador = contador + passo;
+    fator = fator * contador;
+}
+bool passou(int limite) {
+    return contador > limite;
+}

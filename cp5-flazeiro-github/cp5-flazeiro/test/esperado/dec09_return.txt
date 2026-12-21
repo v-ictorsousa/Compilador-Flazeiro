@@ -1,0 +1,2 @@
+linha 6: função 'b' não tem 'return'
+1 erro(s), 0 aviso(s)

@@ -1,0 +1,16 @@
+usos:
+linha 3: a -> a@2
+linha 3: b -> b@2
+linha 6: x -> x@1
+linha 8: n -> n@5
+linha 10: x -> x@8
+linha 11: x -> x@8
+linha 11: soma -> soma@2
+linha 11: y -> y@10
+linha 11: n -> n@5
+linha 13: y -> y@6
+linha 13: x -> x@8
+linha 15: x -> x@1
+linha 15: y -> y@6
+erros:
+nenhum
